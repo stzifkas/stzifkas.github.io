@@ -3,7 +3,10 @@ layout: post
 title: "The Agent Had Permission"
 date: 2026-11-29 12:00:00 +0200
 categories: [llm, security, software]
+image: /assets/the-agent-had-permission.jpg
 ---
+
+![Thomas de Keyser, Portrait of Constantijn Huygens and his (?) Clerk, 1627: a young man hands a letter to Huygens at his desk.](/assets/the-agent-had-permission.jpg)
 
 An engineer asks an agent to investigate a failed deployment.
 
@@ -84,3 +87,7 @@ None of this requires deciding whether an agent is intelligent, malicious or ali
 The ticket was closed. The deployment was green. Every credential was valid.
 
 The interesting question is still who authorized the rollback.
+
+---
+
+*Cover: Thomas de Keyser, Portrait of Constantijn Huygens and his (?) Clerk, 1627. National Gallery, London. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thomas_de_Keyser_-_Portret_van_Constantijn_Huygens_en_zijn_secretaris.jpg). Resized for the web; full composition retained.*
