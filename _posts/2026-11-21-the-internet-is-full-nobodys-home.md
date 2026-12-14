@@ -2,6 +2,8 @@
 layout: post
 title: "The Internet Is Full. Nobody's Home."
 date: 2026-11-21 04:55:00 +0200
+tags: [Engineering]
+description: "Somewhere, a server is having the busiest day of its life. Nobody visited the website."
 categories: [web, software, ai, economics]
 ---
 

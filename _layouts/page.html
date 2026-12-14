@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="wrap story">
+  <header class="story-heading">
+    <a class="back" href="{{ '/#writing' | relative_url }}">{% include icon.html name="back" %}All writing</a>
+    <h1>{{ page.title | escape }}<span class="cursor" aria-hidden="true"></span></h1>
+  </header>
+  <div class="prose">{{ content }}</div>
+</article>

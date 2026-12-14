@@ -1,0 +1,26 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+description: Open-source projects by Sokratis Tzifkas, from Python tools for LLM agents to a spacecraft procedure interpreter.
+projects:
+  - name: agentypes
+    description: Python types and a linter for catching mistakes where LLM agents call tools.
+    post: the-email-address-was-valid
+  - name: sieve
+    description: Transparent feedback compression middleware for LLM coding agents.
+    post: sieve-red-room
+  - name: pluto-ecss
+    description: A parser and interpreter for PLUTO, the ECSS spacecraft operations procedure language.
+    post: ill-see-you-in-seven-years
+---
+{% for project in page.projects %}
+  {% assign article = site.posts | where: 'slug', project.post | first %}
+  <section class="project">
+    <h2><a href="{{ site.github_url }}/{{ project.name }}">{{ project.name }}{% include icon.html name="external" %}</a></h2>
+    <p>{{ project.description }}</p>
+    {% if article %}
+      <a href="{{ article.url | relative_url }}">Read “{{ article.title | escape }}” {% include icon.html name="arrow" %}</a>
+    {% endif %}
+  </section>
+{% endfor %}

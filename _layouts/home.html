@@ -1,44 +1,53 @@
 ---
 layout: default
 ---
-
-<div class="home">
-  {%- if page.title -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%}
-
-  {{ content }}
-  <div class="home-layout">
-    <main class="home-main">
-      {%- if site.posts.size > 0 -%}
-        <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
-        <ul class="post-list">
-          {%- for post in site.posts -%}
-          <li>
-            <a class="post-card" href="{{ post.url | relative_url }}">
-              {%- if post.image -%}
-              <div class="post-card__thumb">
-                <img src="{{ post.image | relative_url }}" alt="" loading="lazy" decoding="async" width="148" height="99">
-              </div>
-              {%- endif -%}
-              <div class="post-card__body">
-                <span class="post-meta">
-                  {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-                  {{ post.date | date: date_format }}
-                </span>
-                <h3 class="post-card__title">{{ post.title | escape }}</h3>
-                <p class="post-excerpt">{{ post.content | strip_html | truncatewords: 30 }}</p>
-              </div>
-            </a>
-          </li>
-          {%- endfor -%}
-        </ul>
-
-        <p class="rss-subscribe">subscribe <a href="https://firewithmiddleware.substack.com/subscribe">via Substack</a> or <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
-      {%- endif -%}
-    </main>
-
-    {%- include projects_sidebar.html -%}
+<section class="hero" aria-labelledby="site-title">
+  <img class="panorama" src="{{ '/assets/lookout.webp' | relative_url }}" alt="" width="2172" height="724" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <h1 id="site-title">Fire Walk With<br>Middleware<span class="cursor" aria-hidden="true"></span></h1>
+    <p>Software engineering, LLMs, and whatever I’m building.</p>
+    <button class="sound icon-button" aria-label="Forest ambience" title="Play forest ambience" aria-pressed="false" hidden>
+      {% include icon.html name="muted" %}{% include icon.html name="playing" %}
+    </button>
   </div>
-
-</div>
+</section>
+<section class="wrap archive" aria-labelledby="writing">
+  <div class="archive-header">
+    <h2 id="writing">Latest writing</h2>
+    <div class="archive-controls" hidden>
+      <label class="filter">
+        <span>All topics</span>{% include icon.html name="down" %}
+        <select aria-label="Filter by topic">
+          <option value="">All topics</option>
+          {% assign topics = site.tags | sort %}
+          {% for pair in topics %}
+            <option>{{ pair[0] | escape }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <div class="view-switch" role="group" aria-label="Writing layout">
+        <button class="icon-button" data-view="list" aria-label="List view" title="List view" aria-pressed="true">{% include icon.html name="list" %}</button>
+        <button class="icon-button" data-view="grid" aria-label="Grid view" title="Grid view" aria-pressed="false">{% include icon.html name="grid" %}</button>
+      </div>
+    </div>
+  </div>
+  <p class="sr-only" role="status"></p>
+  <ul class="archive-items" data-view="list">
+    {% for post in site.posts %}
+      <li data-topics="{{ post.tags | join: '|' | escape }}">
+        <a class="entry" href="{{ post.url | relative_url }}">
+          <div class="thumbnail">
+            {% include thumbnail.html post=post first=forloop.first %}
+          </div>
+          <div class="entry-body">
+            {% include meta.html entry=post %}
+            <h3>{{ post.title | escape }}</h3>
+            <p>{{ post.description | default: post.content | strip_html | normalize_whitespace | truncatewords: 34 | escape_once }}</p>
+          </div>
+          {% include icon.html name="arrow" %}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+<script defer src="{{ '/assets/ambience.js' | relative_url }}"></script>

@@ -2,6 +2,8 @@
 layout: post
 title: "The Email Address Was Valid"
 date: 2026-12-12 12:00:00 +0200
+tags: [Python, AI agents, Open source]
+focus: 50% 27%
 categories: [llm, security, software]
 image: /assets/the-email-address-was-valid.jpg
 description: "I released agentypes, a Python library for catching mistakes in the code around LLM agents. It starts with two calls to send_email and one missing type error."

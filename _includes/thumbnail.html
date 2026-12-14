@@ -1,0 +1,11 @@
+{% comment %}A matching WebP is optional. New posts work with just an image in front matter.{% endcomment %}
+{% if include.post.image %}
+  {% assign name = include.post.image | split: '/' | last | split: '.' | first %}
+  {% assign path = '/assets/thumbnails/' | append: name | append: '.webp' %}
+  {% assign small = site.static_files | where: 'path', path | first %}
+  <img src="{{ small.path | default: include.post.image | relative_url }}" alt=""
+    {% unless include.first %}loading="lazy"{% endunless %} decoding="async"
+    {% if include.post.focus %}style="object-position: {{ include.post.focus }}"{% endif %}>
+{% else %}
+  <img src="{{ '/assets/lookout.webp' | relative_url }}" alt="" style="object-position: 85% center">
+{% endif %}

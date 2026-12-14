@@ -2,6 +2,8 @@
 layout: post
 title: "The Protocol You Like Is Going to Come Back in Style"
 date: 2026-04-18
+tags: [Security]
+description: "What happens to end-to-end encryption when the new participant in the conversation is an AI assistant?"
 categories: security
 image: /assets/the-protocol-you-like.png
 ---

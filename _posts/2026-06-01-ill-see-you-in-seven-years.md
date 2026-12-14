@@ -2,6 +2,8 @@
 layout: post
 title: "I'll See You in Seven Years"
 date: 2026-06-01
+tags: [Open source, Engineering]
+description: "In 2019 I wrote a parser for a spacecraft language and then I left it in a drawer for seven years."
 categories: [open-source, space, parsers]
 image: /assets/pluto-ecss-cover.png
 ---

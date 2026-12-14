@@ -1,0 +1,7 @@
+{%- assign minutes = include.entry.content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 -%}
+<div class="meta">
+  <time datetime="{{ include.entry.date | date_to_xmlschema }}">{{ include.entry.date | date: "%b %-d, %Y" }}</time>
+  {% if include.entry.author %}<span>{{ include.entry.author | escape }}</span>{% endif %}
+  <span>{{ minutes }} min read</span>
+  {%- if include.entry.tags.size > 0 -%}<span class="topic">{{ include.entry.tags | first | escape }}</span>{%- endif -%}
+</div>

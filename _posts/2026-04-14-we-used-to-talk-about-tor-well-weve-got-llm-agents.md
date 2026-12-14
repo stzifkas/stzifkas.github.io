@@ -2,6 +2,8 @@
 layout: post
 title: "We Used to Talk About Tor. Well We’ve Got LLM Agents"
 date: 2026-04-14
+tags: [AI agents, Security]
+description: "We spent years worrying about who could see our traffic. What happens when we hand an agent the keys to act on our behalf?"
 categories: llm security
 image: /assets/wbtor.png
 ---

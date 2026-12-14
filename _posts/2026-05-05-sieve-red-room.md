@@ -2,6 +2,8 @@
 layout: post
 title: "Sieve: The Same Failure, Smaller"
 date: 2026-05-05
+tags: [Open source, AI agents]
+description: "A coding agent sees the same wall of test output over and over. How much of it does the agent actually need?"
 categories: [llm-agents, developer-tools, compression, coding-agents]
 image: /assets/sieve-cover.png
 ---

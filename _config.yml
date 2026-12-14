@@ -7,10 +7,9 @@ url: "https://stzifkas.github.io"
 
 author: stzifkas
 
-theme: minima
-
-minima:
-  skin: dark
+author_name: Sokratis Tzifkas
+github_url: "https://github.com/stzifkas"
+subscribe_url: "https://firewithmiddleware.substack.com/subscribe"
 
 plugins:
   - jekyll-feed

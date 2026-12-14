@@ -2,6 +2,8 @@
 layout: post
 title: "You Are the Bottleneck"
 date: 2026-10-18 00:25:00 +0300
+tags: [Engineering, AI agents]
+description: "AI agents can save developers time. Who gets to spend it?"
 categories: [llm, software, economics]
 image: /assets/you-are-the-bottleneck.jpg
 ---

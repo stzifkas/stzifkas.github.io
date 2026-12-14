@@ -2,6 +2,8 @@
 layout: post
 title: "The Ciphertexts Are Not What They Seem"
 date: 2026-08-10
+tags: [Security, Python]
+description: "Why the lifetime of a secret matters when you’re planning a move to post-quantum cryptography."
 categories: [security, crypto, python]
 image: /assets/the-ciphertexts-are-not-what-they-seem.png
 ---

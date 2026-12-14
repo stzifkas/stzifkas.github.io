@@ -2,6 +2,9 @@
 layout: post
 title: "The Agent Had Permission"
 date: 2026-11-29 12:00:00 +0200
+tags: [Security, AI agents]
+description: "The ticket was closed. The deployment was green. Every credential was valid. The interesting question is still who authorized the rollback."
+focus: 50% 25%
 categories: [llm, security, software]
 image: /assets/the-agent-had-permission.jpg
 ---

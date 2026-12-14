@@ -2,6 +2,8 @@
 layout: post
 title: "The Waiter, the Strawberry, and the Dinner Table That Broke the Machine"
 date: 2026-05-07
+tags: [Reasoning]
+description: "Three puzzles about what happens when you recognise the shape of an answer before you understand the question."
 categories: reasoning
 image: /assets/waiter-strawberry-dinner-table.png
 ---

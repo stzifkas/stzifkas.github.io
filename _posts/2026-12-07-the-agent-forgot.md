@@ -2,6 +2,7 @@
 layout: post
 title: "The Agent Forgot, but the System Didn't"
 date: 2026-12-07 10:00:00 +0200
+tags: [AI agents, Engineering]
 categories: [llm, security, software]
 image: /assets/the-agent-forgot.jpg
 description: "How durable operation records and reconciliation help agents recover when a tool call may have already changed the world."

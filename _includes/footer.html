@@ -1,0 +1,7 @@
+<footer class="wrap site-footer">
+  <span>© {{ site.time | date: '%Y' }} {{ site.author_name }}</span>
+  <a href="{{ site.github_url }}">GitHub</a>
+  <a href="{{ site.subscribe_url }}">Substack</a>
+  <a href="{{ '/feed.xml' | relative_url }}">{% include icon.html name="rss" %}RSS</a>
+  <a class="icon-button" href="#top" aria-label="Back to top">{% include icon.html name="up" %}</a>
+</footer>

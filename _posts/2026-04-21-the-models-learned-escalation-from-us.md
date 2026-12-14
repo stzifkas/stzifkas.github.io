@@ -2,6 +2,8 @@
 layout: post
 title: "The Models Learned Escalation From Us"
 date: 2026-04-21
+tags: [Security, AI agents]
+description: "What nuclear crisis simulations tell us about the strategic thinking we taught language models."
 categories: security
 image: /assets/the-models-learned-escalation-from-us.png
 ---

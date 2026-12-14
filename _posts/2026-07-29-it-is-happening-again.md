@@ -2,6 +2,8 @@
 layout: post
 title: "It Is Happening Again"
 date: 2026-07-29
+tags: [AI agents, Security]
+description: "A scorecard for the agent-security essay I wrote in April, including the parts I got wrong."
 categories: [llm, security]
 image: /assets/it-is-happening-again.png
 ---

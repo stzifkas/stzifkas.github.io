@@ -1,0 +1,18 @@
+<dialog id="search" aria-label="Search writing">
+  <form role="search">
+    {% include icon.html name="search" %}
+    <input autofocus type="search" placeholder="Search writing…" aria-label="Search writing" autocomplete="off">
+    <button type="button" class="icon-button" aria-label="Close search">{% include icon.html name="close" %}</button>
+  </form>
+  <p role="status">Recent writing</p>
+  <ul>
+    {% for post in site.posts %}
+      <li data-keywords="{{ post.tags | concat: post.categories | join: ' ' | escape }} {{ post.description | escape }}">
+        <a href="{{ post.url | relative_url }}">
+          {{ post.title | escape }}
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</dialog>
